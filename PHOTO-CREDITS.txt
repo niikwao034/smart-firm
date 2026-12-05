@@ -1,0 +1,2 @@
+hero.webp: Smart Firm own image, made for this project
+signin.webp: Smart Firm own image, made for this project
